@@ -1,0 +1,22 @@
+{
+  "name": "playwright-test-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ci": "CI=true PW_HEADLESS=1 npx playwright test --project=chromium",
+    "test:ui": "playwright test --ui",
+    "test:users": "playwright test tests/users --project=chromium",
+    "test:users:headed": "PLAYWRIGHT_HEADED=1 playwright test tests/users --project=chromium",
+    "test:admin": "playwright test tests/admin --project=chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  }
+}
